@@ -26,7 +26,7 @@ dependencies {
     // (no more -R0.1-SNAPSHOT). Pinned to the latest "-stable" build as of writing;
     // bump as needed by checking:
     // https://repo.papermc.io/repository/maven-public/io/papermc/paper/paper-api/maven-metadata.xml
-    compileOnly("io.papermc.paper:paper-api:26.1.2.build.74-stable")
+    compileOnly("io.papermc.paper:paper-api:26.3.build.278-stable")
 
     // Shaded into the plugin jar (relocated below) — see spec: SQLite writes must be serialized
     // through a single guarded connection once the storage layer is implemented.
