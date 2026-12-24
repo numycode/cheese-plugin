@@ -2,5 +2,12 @@
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
   "extends": [
     "config:recommended"
+  ],
+  "packageRules": [
+    {
+      "description": "Stay on the server's Minecraft version: move paper-api, mockbukkit-v26.1.2 and plugin.yml's api-version together, by hand",
+      "matchPackageNames": ["io.papermc.paper:paper-api"],
+      "allowedVersions": "/^26\\.1\\.2\\./"
+    }
   ]
 }
