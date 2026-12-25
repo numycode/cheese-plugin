@@ -30,7 +30,7 @@ dependencies {
 
     // Shaded into the plugin jar (relocated below) — see spec: SQLite writes must be serialized
     // through a single guarded connection once the storage layer is implemented.
-    implementation("org.xerial:sqlite-jdbc:3.53.2.0")
+    implementation("org.xerial:sqlite-jdbc:3.55.0.0")
 
     testImplementation(platform("org.junit:junit-bom:5.11.0"))
     testImplementation("org.junit.jupiter:junit-jupiter")
