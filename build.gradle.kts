@@ -32,7 +32,7 @@ dependencies {
     // through a single guarded connection once the storage layer is implemented.
     implementation("org.xerial:sqlite-jdbc:3.53.2.0")
 
-    testImplementation(platform("org.junit:junit-bom:5.11.0"))
+    testImplementation(platform("org.junit:junit-bom:5.14.5"))
     testImplementation("org.junit.jupiter:junit-jupiter")
     testRuntimeOnly("org.junit.platform:junit-platform-launcher")
 
